@@ -242,10 +242,10 @@
   {
    "start": 18.6,
    "end": 20.732,
-   "text": "שש בריבוע נותנים 36.",
+   "text": "6 בריבוע נותנים 36.",
    "words": [
     {
-     "t": "שש",
+     "t": "6",
      "s": 18.6,
      "e": 18.7
     },
@@ -428,5 +428,7 @@
     }
    ]
   }
- ]
+ ],
+ "captions_default": "off",
+ "captions_default_reason": "caption_covers_content"
 }

@@ -445,5 +445,7 @@
     }
    ]
   }
- ]
+ ],
+ "captions_default": "off",
+ "captions_default_reason": "caption_covers_content"
 }
